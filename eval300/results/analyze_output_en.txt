@@ -1,0 +1,33 @@
+
+[All trials] 300 trials
+  success     A 38/100 (38%, 29-48%)  P1:11 P2:5 P3:6 P4:7 P5:9
+  success     R 45/100 (45%, 36-55%)  P1:8 P2:11 P3:8 P4:4 P5:14
+  success     C 62/100 (62%, 52-71%)  P1:15 P2:8 P3:18 P4:14 P5:7
+    C vs A Fisher p=0.001 round permutation p=0.042
+    R vs A Fisher p=0.389 round permutation p=0.582
+    C vs R Fisher p=0.023 round permutation p=0.133
+  first_grasp A 28/100 (28%, 20-37%)  P1:12 P2:5 P3:3 P4:2 P5:6
+  first_grasp R 39/100 (39%, 30-49%)  P1:8 P2:10 P3:6 P4:2 P5:13
+  first_grasp C 58/100 (58%, 48-67%)  P1:15 P2:8 P3:15 P4:13 P5:7
+    C vs A Fisher p=0.000 round permutation p=0.021
+    R vs A Fisher p=0.134 round permutation p=0.263
+    C vs R Fisher p=0.011 round permutation p=0.105
+
+[Excluding hand interventions] 300 trials
+  success     A 38/100 (38%, 29-48%)  P1:11 P2:5 P3:6 P4:7 P5:9
+  success     R 45/100 (45%, 36-55%)  P1:8 P2:11 P3:8 P4:4 P5:14
+  success     C 62/100 (62%, 52-71%)  P1:15 P2:8 P3:18 P4:14 P5:7
+    C vs A Fisher p=0.001 round permutation p=0.042
+    R vs A Fisher p=0.389 round permutation p=0.582
+    C vs R Fisher p=0.023 round permutation p=0.133
+  first_grasp A 28/100 (28%, 20-37%)  P1:12 P2:5 P3:3 P4:2 P5:6
+  first_grasp R 39/100 (39%, 30-49%)  P1:8 P2:10 P3:6 P4:2 P5:13
+  first_grasp C 58/100 (58%, 48-67%)  P1:15 P2:8 P3:15 P4:13 P5:7
+    C vs A Fisher p=0.000 round permutation p=0.021
+    R vs A Fisher p=0.134 round permutation p=0.263
+    C vs R Fisher p=0.011 round permutation p=0.105
+
+first_grasp per round (A/R/C): [[2, 2, 5], [7, 6, 2], [1, 4, 5], [3, 4, 6], [2, 5, 8], [0, 0, 3], [0, 7, 4], [3, 2, 7], [4, 4, 8], [6, 5, 10]]
+Live vs video judgment, success: 300/300 agree, differing trials []
+Live vs video judgment, first_grasp: 299/300 agree, differing trials ['T236']
+Discarded/interrupted: [('b07', '2', 'discarded', 'left_at_12s'), ('b30', '8', 'discarded', 'left_at_14s')]

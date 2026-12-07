@@ -1,0 +1,58 @@
+{
+ "created": "2026-12-02T12:07:31",
+ "order": [
+  "C",
+  "R",
+  "A",
+  "A",
+  "C",
+  "R",
+  "R",
+  "A",
+  "C",
+  "C",
+  "A",
+  "R",
+  "C",
+  "A",
+  "R",
+  "R",
+  "C",
+  "A",
+  "A",
+  "C",
+  "R",
+  "R",
+  "A",
+  "C",
+  "A",
+  "C",
+  "R",
+  "C",
+  "A",
+  "R"
+ ],
+ "models": {
+  "A": {
+   "dir": "m2c17f1",
+   "repo": "swsvv/act_so101_eraser_basket_3090",
+   "revision": "8a62595c323fae1657ae1d4d5f05b75d35c37a30",
+   "sha256": "a97aabf41479b97e23bc111bd8ae9fcd6f8c6d07ef9751139f252714bc1bd736"
+  },
+  "R": {
+   "dir": "md73567",
+   "repo": "swsvv/act_tc_so101_eraser_basket_R",
+   "revision": "713fee5f0e4f5dd0f6b02f812adf642ccfad3aac",
+   "sha256": "0a3270dbda600852a286eeea637d46a7ad21b5f19552367465921e5dff88e209"
+  },
+  "C": {
+   "dir": "m7f7278",
+   "repo": "swsvv/act_tc_so101_eraser_basket_C",
+   "revision": "6c6d90585d8ebc7cb598a180889b2ac784ecd74d",
+   "sha256": "6b0eda8cb0acff226b6f46403dda31539ac3e12c5445ad7658e79a3dec251982"
+  }
+ },
+ "plugin_sha256": "b503c7f546e6b52bb4c04d0a5ee0c2ab84c7ba3a2539174a7d9b40ed7e1ebd19",
+ "git_head": "893ffe359a0de7a976ef87cf851d3676145a5e91",
+ "eval_script_sha256": "4ee3ec971cdc07353f55250386adbcce22f5ade647607359d5290c23eb28977f"
+}

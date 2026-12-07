@@ -1,0 +1,70 @@
+1. exact McNemar, trials paired by round and slot
+  first_grasp C vs R: only C 40, only R 21, p=0.0204
+  first_grasp C vs A: only C 38, only A 8, p=0.0000
+  first_grasp R vs A: only R 25, only A 14, p=0.1081
+  success     C vs R: only C 38, only R 21, p=0.0363
+  success     C vs A: only C 35, only A 11, p=0.0005
+  success     R vs A: only R 26, only A 19, p=0.3713
+
+2. block overdispersion of first_grasp (binomial simulation, 20000 draws)
+  A   X2=24.6 p=0.0031 blocks [2, 7, 1, 3, 2, 0, 0, 3, 4, 6]
+  R   X2=16.4 p=0.0534 blocks [2, 6, 4, 4, 5, 0, 7, 2, 4, 5]
+  C   X2=22.8 p=0.0047 blocks [5, 2, 5, 6, 8, 3, 4, 7, 8, 10]
+  all X2=63.8 p=0.0000
+  design effect (X2/df) = 2.36
+  success (no simulation): X2=59.4, design effect = 2.20
+
+3. design-effect-adjusted z test, first_grasp
+  C-R: diff +0.19, z=1.78, p=0.0748
+  C-A: diff +0.30, z=2.93, p=0.0034
+  R-A: diff +0.11, z=1.08, p=0.2803
+
+4. round-level tests on per-round differences (10 units, each = 10 trials per model)
+  first_grasp C-R: diffs [3, -4, 1, 2, 3, 3, -3, 5, 4, 5] | exact perm p=0.1055 | rounds won 8/2, sign p=0.109 | cluster bootstrap 95% +0.00..+0.35
+  first_grasp C-A: diffs [3, -5, 4, 3, 6, 3, 4, 4, 4, 4] | exact perm p=0.0195 | rounds won 9/1, sign p=0.021 | cluster bootstrap 95% +0.10..+0.43
+  first_grasp R-A: diffs [0, -1, 3, 1, 3, 0, 7, -1, 0, -1] | exact perm p=0.2656 | rounds won 4/3, sign p=1.000 | cluster bootstrap 95% -0.02..+0.28
+  success     C-R: diffs [1, -5, 2, 3, 3, 4, -2, 4, 2, 5] | exact perm p=0.1367 | rounds won 8/2, sign p=0.109 | cluster bootstrap 95% -0.02..+0.33
+  success     C-A: diffs [1, -4, 4, 4, 4, 3, 5, 5, 0, 2] | exact perm p=0.0391 | rounds won 8/1, sign p=0.039 | cluster bootstrap 95% +0.06..+0.39
+  success     R-A: diffs [0, 1, 2, 1, 1, -1, 7, 1, -2, -3] | exact perm p=0.5781 | rounds won 6/3, sign p=0.508 | cluster bootstrap 95% -0.07..+0.24
+
+5. paired t / Wilcoxon on round differences, GEE logistic (reference R)
+  first_grasp C-R: paired t p=0.0852 95% -0.03..+0.41 | Wilcoxon p=0.1289
+  first_grasp C-A: paired t p=0.0104 95% +0.09..+0.51 | Wilcoxon p=0.0566
+  first_grasp R-A: paired t p=0.2070 95% -0.07..+0.29 | Wilcoxon p=0.2812
+  success     C-R: paired t p=0.1125 95% -0.05..+0.39 | Wilcoxon p=0.1406
+  success     C-A: paired t p=0.0239 95% +0.04..+0.44 | Wilcoxon p=0.0430
+  success     R-A: paired t p=0.4351 95% -0.12..+0.26 | Wilcoxon p=0.5742
+  GEE cluster=block first_grasp C vs R OR 2.16 (95% 0.98-4.76) p=0.0560 | A vs R p=0.2550 | within-cluster corr 0.124
+  GEE cluster=block success     C vs R OR 1.99 (95% 0.95-4.17) p=0.0671 | A vs R p=0.4752 | within-cluster corr 0.108
+  GEE cluster=round first_grasp C vs R OR 2.16 (95% 1.01-4.61) p=0.0463 | A vs R p=0.1664 | within-cluster corr 0.071
+  GEE cluster=round success     C vs R OR 1.99 (95% 0.94-4.21) p=0.0704 | A vs R p=0.3957 | within-cluster corr 0.064
+
+6. descriptive tables
+  first_grasp A: 12/2 15/60, 12/3 13/40 | P1..P5 (of 20) [12, 5, 3, 2, 6]
+  first_grasp R: 12/2 21/60, 12/3 18/40 | P1..P5 (of 20) [8, 10, 6, 2, 13]
+  first_grasp C: 12/2 29/60, 12/3 29/40 | P1..P5 (of 20) [15, 8, 15, 13, 7]
+  success     A: 12/2 20/60, 12/3 18/40 | P1..P5 (of 20) [11, 5, 6, 7, 9]
+  success     R: 12/2 24/60, 12/3 21/40 | P1..P5 (of 20) [8, 11, 8, 4, 14]
+  success     C: 12/2 32/60, 12/3 30/40 | P1..P5 (of 20) [15, 8, 18, 14, 7]
+  success given first grasp A: hit 27/28, miss 11/72
+  success given first grasp R: hit 39/39, miss 6/61
+  success given first grasp C: hit 57/58, miss 5/42
+
+7. GEE on the 0/1 outcome, identity link, clustered by block (30 clusters)
+   difference in percentage points, Mancl-DeRouen bias-reduced SE, t with 27 df
+  success     C-R: +17.0 (95% -3.7..+37.7) p=0.1028
+  success     C-A: +24.0 (95% +0.4..+47.6) p=0.0465
+  success     R-A: +7.0 (95% -15.1..+29.1) p=0.5215
+  first_grasp C-R: +19.0 (95% -3.2..+41.2) p=0.0899
+  first_grasp C-A: +30.0 (95% +6.6..+53.4) p=0.0138
+  first_grasp R-A: +11.0 (95% -10.4..+32.4) p=0.3020
+
+8. block success rates (30 points) ~ model + round; contrasts in percentage points, t with 18 df
+  success     round effect F-test p=0.1267, residual df 18
+  success     C-R: +17.0 (95% -2.0..+36.0) p=0.0763
+  success     C-A: +24.0 (95% +5.0..+43.0) p=0.0161
+  success     R-A: +7.0 (95% -12.0..+26.0) p=0.4487
+  first_grasp round effect F-test p=0.1248, residual df 18
+  first_grasp C-R: +19.0 (95% -0.1..+38.1) p=0.0514
+  first_grasp C-A: +30.0 (95% +10.9..+49.1) p=0.0040
+  first_grasp R-A: +11.0 (95% -8.1..+30.1) p=0.2426

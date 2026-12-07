@@ -1,0 +1,972 @@
+1796276467.76 Policy: ~/repo/eval/eval300/models/m7f7278  device=cpu
+1796276467.76 Recording to: ~/repo/eval/eval300/data/rollout_abl_b28_s1
+1796276467.76 Fill results in: ~/repo/eval/eval300/logs/b28_s1_unused.csv
+1796276467.76 Position order: episode 0=P1, 1=P2, 2=P3, 3=P4, 4=P5, 5=P1, ...
+1796276470.74 WARNING:root:No accelerated backend detected. Using default cpu, this will be slow.
+1796276470.74 WARNING:lerobot.configs.policies:Device 'cuda' is not available. Switching to 'cpu'.
+1796276470.74 INFO 2026-12-03 14:41:10 _rollout.py:247 Building rollout context...
+1796276470.74 INFO 2026-12-03 14:41:10 /context.py:455 Loading policy from '~/repo/eval/eval300/models/m7f7278'...
+1796276471.10 Loading weights from local directory
+1796276471.12 INFO 2026-12-03 14:41:11 /context.py:489 Policy loaded: type=act_tc, device=cpu
+1796276471.13 INFO 2026-12-03 14:41:11 /context.py:337 Connecting robot (so100_follower)...
+1796276472.47 INFO 2026-12-03 14:41:12 a_opencv.py:195 OpenCVCamera(/dev/cam_top) connected.
+1796276473.80 INFO 2026-12-03 14:41:13 a_opencv.py:195 OpenCVCamera(/dev/cam_wrist) connected.
+1796276473.85 INFO 2026-12-03 14:41:13 follower.py:128 follower SOFollower connected.
+1796276473.85 INFO 2026-12-03 14:41:13 /context.py:339 Robot connected: so_follower
+1796276473.85 INFO 2026-12-03 14:41:13 /context.py:342 Captured initial robot position (6 keys)
+1796276473.85 INFO 2026-12-03 14:41:13 /context.py:380 Setting up dataset (repo_id=swsvv/rollout_abl_b28_s1)...
+1796276473.92 INFO 2026-12-03 14:41:13 /context.py:427 Dataset ready: swsvv/rollout_abl_b28_s1 (0 existing episodes)
+1796276473.93 INFO 2026-12-03 14:41:13 /context.py:585 Creating inference engine (type=sync)...
+1796276473.93 INFO 2026-12-03 14:41:13 /factory.py:193 Creating inference engine: sync
+1796276473.93 INFO 2026-12-03 14:41:13 ence/sync.py:63 SyncInferenceEngine initialized (device=cpu, action_keys=6)
+1796276473.93 INFO 2026-12-03 14:41:13 /context.py:607 Rollout context assembled successfully
+1796276473.93 INFO 2026-12-03 14:41:13 _rollout.py:251 Rollout strategy: episodic
+1796276473.93 INFO 2026-12-03 14:41:13 _rollout.py:252 Robot: so100_follower | FPS: 30 | Duration: infinite
+1796276473.93 INFO 2026-12-03 14:41:13 gies/core.py:99 Starting inference engine...
+1796276473.93 INFO 2026-12-03 14:41:13 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276473.93 INFO 2026-12-03 14:41:13 ence/sync.py:71 SyncInferenceEngine started (inline mode — no background thread)
+1796276473.93 INFO 2026-12-03 14:41:13 ies/core.py:103 Inference engine started
+1796276473.93 INFO 2026-12-03 14:41:13 rd_input.py:388 Using terminal keyboard input — keep this terminal focused (Right/Left/Esc, or n=next, r=re-record, q=quit).
+1796276473.93 INFO 2026-12-03 14:41:13 episodic.py:105 Episodic strategy ready
+1796276473.93 INFO 2026-12-03 14:41:13 _rollout.py:267 Rollout setup complete, starting rollout...
+1796276473.93 INFO 2026-12-03 14:41:13 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276473.93 INFO 2026-12-03 14:41:13 ls/utils.py:150 Recording episode 0
+1796276474.21 Svt[info]: -------------------------------------------
+1796276474.21 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276474.21 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276474.21 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276474.21 Svt[info]: -------------------------------------------
+1796276474.21 Svt[warn]: Preset M12 is mapped to M10.
+1796276474.21 Svt[info]: Level of Parallelism: 2
+1796276474.21 Svt[info]: Number of PPCS 42
+1796276474.21 Svt[info]: [asm level on system : up to avx512icl]
+1796276474.21 Svt[info]: [asm level selected : up to avx512icl]
+1796276474.21 Svt[info]: -------------------------------------------
+1796276474.21 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276474.21 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276474.21 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276474.21 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276474.21 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276474.21 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276474.21 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276474.21 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276474.21 Svt[info]: Svt[info]: -------------------------------------------
+1796276474.23 Svt[info]: -------------------------------------------
+1796276474.23 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276474.23 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276474.23 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276474.23 Svt[info]: -------------------------------------------
+1796276474.23 Svt[warn]: Preset M12 is mapped to M10.
+1796276474.23 Svt[info]: Level of Parallelism: 2
+1796276474.23 Svt[info]: Number of PPCS 42
+1796276474.23 Svt[info]: [asm level on system : up to avx512icl]
+1796276474.23 Svt[info]: [asm level selected : up to avx512icl]
+1796276474.23 Svt[info]: -------------------------------------------
+1796276474.23 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276474.23 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276474.23 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276474.23 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276474.23 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276474.23 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276474.23 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276474.23 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276474.23 Svt[info]: Svt[info]: -------------------------------------------
+1796276474.25 WARNING 2026-12-03 14:41:14 le_timer.py:407 Control loop is running slower (22.5 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276475.53 WARNING 2026-12-03 14:41:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276475.53 {   'elbow_flex': {   'original goal_pos': 75.32717895507812,
+1796276475.53                       'safe goal_pos': 75.62637362637362}}
+1796276475.59 WARNING 2026-12-03 14:41:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276475.59 {   'elbow_flex': {   'original goal_pos': 71.00271606445312,
+1796276475.59                       'safe goal_pos': 71.23076923076923}}
+1796276475.66 WARNING 2026-12-03 14:41:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276475.66 {   'elbow_flex': {   'original goal_pos': 67.48832702636719,
+1796276475.66                       'safe goal_pos': 67.89010989010988}}
+1796276475.69 WARNING 2026-12-03 14:41:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276475.69 {   'elbow_flex': {   'original goal_pos': 65.5506362915039,
+1796276475.69                       'safe goal_pos': 65.95604395604396}}
+1796276475.83 WARNING 2026-12-03 14:41:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276475.83 {   'elbow_flex': {   'original goal_pos': 59.15806579589844,
+1796276475.83                       'safe goal_pos': 59.18681318681318}}
+1796276477.79 WARNING 2026-12-03 14:41:17 le_timer.py:407 Control loop is running slower (3.8 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276479.47 WARNING 2026-12-03 14:41:19 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276479.47 {   'gripper': {   'original goal_pos': 17.059995651245117,
+1796276479.47                    'safe goal_pos': 12.481556002682764}}
+1796276479.51 WARNING 2026-12-03 14:41:19 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276479.51 {   'gripper': {   'original goal_pos': 19.016189575195312,
+1796276479.51                    'safe goal_pos': 14.761904761904763}}
+1796276479.54 WARNING 2026-12-03 14:41:19 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276479.54 {   'gripper': {   'original goal_pos': 21.207447052001953,
+1796276479.54                    'safe goal_pos': 17.645875251509054}}
+1796276479.58 WARNING 2026-12-03 14:41:19 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276479.58 {   'gripper': {   'original goal_pos': 22.22382354736328,
+1796276479.58                    'safe goal_pos': 20.52984574111335}}
+1796276479.61 WARNING 2026-12-03 14:41:19 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276479.61 {   'gripper': {   'original goal_pos': 23.23470687866211,
+1796276479.61                    'safe goal_pos': 23.145539906103288}}
+1796276481.37 WARNING 2026-12-03 14:41:21 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276481.65 WARNING 2026-12-03 14:41:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276481.65 {   'gripper': {   'original goal_pos': 10.1356201171875,
+1796276481.65                    'safe goal_pos': 10.52313883299799}}
+1796276481.69 WARNING 2026-12-03 14:41:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276481.69 {   'gripper': {   'original goal_pos': 7.09800910949707,
+1796276481.69                    'safe goal_pos': 8.51106639839034}}
+1796276481.72 WARNING 2026-12-03 14:41:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276481.72 {   'gripper': {   'original goal_pos': 3.4827685356140137,
+1796276481.72                    'safe goal_pos': 6.230717639168343}}
+1796276481.75 WARNING 2026-12-03 14:41:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276481.75 {   'gripper': {   'original goal_pos': 1.7213119268417358,
+1796276481.75                    'safe goal_pos': 3.2796780684104636}}
+1796276484.96 WARNING 2026-12-03 14:41:24 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276488.56 WARNING 2026-12-03 14:41:28 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276492.15 WARNING 2026-12-03 14:41:32 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276493.47 Right arrow key pressed. Exiting loop...
+1796276493.49 INFO 2026-12-03 14:41:33 ls/utils.py:150 Reset the environment
+1796276513.74 Right arrow key pressed. Exiting loop...
+1796276513.78 
+1796276513.89 Map:   0%|          | 0/541 [00:00<?, ? examples/s]
+1796276513.93 Map:  72%|███████▏  | 389/541 [00:00<00:00, 3855.40 examples/s]
+1796276513.93 Map: 100%|██████████| 541/541 [00:00<00:00, 3718.65 examples/s]
+1796276514.00 [mp4 @ 0x7e8f88000c40] Starting second pass: moving the moov atom to the beginning of the file
+1796276514.00 INFO 2026-12-03 14:41:54 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276514.00 INFO 2026-12-03 14:41:54 ls/utils.py:150 Recording episode 1
+1796276514.00 INFO 2026-12-03 14:41:54 le_timer.py:559 Cadence (episode 1): 27.65 Hz vs 30 Hz target · 541 ticks, 19.6 s measured · 6/540 ticks over the 33.3 ms budget (work mean 10.1 ms, worst 279.4 ms)
+1796276514.30 Svt[info]: -------------------------------------------
+1796276514.30 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276514.30 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276514.30 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276514.30 Svt[info]: -------------------------------------------
+1796276514.30 Svt[warn]: Preset M12 is mapped to M10.
+1796276514.30 Svt[info]: Level of Parallelism: 2
+1796276514.30 Svt[info]: Number of PPCS 42
+1796276514.30 Svt[info]: [asm level on system : up to avx512icl]
+1796276514.30 Svt[info]: [asm level selected : up to avx512icl]
+1796276514.30 Svt[info]: -------------------------------------------
+1796276514.30 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276514.30 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276514.30 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276514.30 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276514.30 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276514.30 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276514.30 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276514.30 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276514.30 Svt[info]: Svt[info]: -------------------------------------------
+1796276514.31 Svt[info]: -------------------------------------------
+1796276514.31 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276514.31 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276514.31 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276514.31 Svt[info]: -------------------------------------------
+1796276514.31 Svt[warn]: Preset M12 is mapped to M10.
+1796276514.31 Svt[info]: Level of Parallelism: 2
+1796276514.31 Svt[info]: Number of PPCS 42
+1796276514.31 Svt[info]: [asm level on system : up to avx512icl]
+1796276514.31 Svt[info]: [asm level selected : up to avx512icl]
+1796276514.31 Svt[info]: -------------------------------------------
+1796276514.31 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276514.31 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276514.31 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276514.31 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276514.31 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276514.31 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276514.31 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276514.31 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276514.31 Svt[info]: Svt[info]: -------------------------------------------
+1796276514.34 WARNING 2026-12-03 14:41:54 le_timer.py:407 Control loop is running slower (23.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276515.55 WARNING 2026-12-03 14:41:55 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276515.55 {   'elbow_flex': {   'original goal_pos': 69.15863800048828,
+1796276515.55                       'safe goal_pos': 69.56043956043956}}
+1796276517.90 WARNING 2026-12-03 14:41:57 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276521.48 WARNING 2026-12-03 14:42:01 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276525.07 WARNING 2026-12-03 14:42:05 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276526.48 WARNING 2026-12-03 14:42:06 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276526.48 {   'gripper': {   'original goal_pos': 17.166950225830078,
+1796276526.48                    'safe goal_pos': 15.633802816901408}}
+1796276527.69 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.69 {   'shoulder_lift': {   'original goal_pos': -27.886648178100586,
+1796276527.69                          'safe goal_pos': -26.923076923076923}}
+1796276527.72 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.72 {   'shoulder_lift': {   'original goal_pos': -30.83965301513672,
+1796276527.72                          'safe goal_pos': -29.032967032967033}}
+1796276527.75 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.75 {   'shoulder_lift': {   'original goal_pos': -32.02711486816406,
+1796276527.75                          'safe goal_pos': -31.142857142857142}}
+1796276527.79 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.79 {   'shoulder_lift': {   'original goal_pos': -36.13127517700195,
+1796276527.79                          'safe goal_pos': -33.78021978021978}}
+1796276527.82 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.82 {   'shoulder_lift': {   'original goal_pos': -37.45188903808594,
+1796276527.82                          'safe goal_pos': -35.62637362637363}}
+1796276527.86 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.86 {   'shoulder_lift': {   'original goal_pos': -41.64743423461914,
+1796276527.86                          'safe goal_pos': -37.824175824175825}}
+1796276527.89 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.89 {   'shoulder_lift': {   'original goal_pos': -43.08819580078125,
+1796276527.89                          'safe goal_pos': -40.02197802197802}}
+1796276527.92 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.92 {   'shoulder_lift': {   'original goal_pos': -45.50881576538086,
+1796276527.92                          'safe goal_pos': -42.747252747252745}}
+1796276527.95 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.95 {   'shoulder_lift': {   'original goal_pos': -49.527931213378906,
+1796276527.95                          'safe goal_pos': -44.94505494505494}}
+1796276527.99 WARNING 2026-12-03 14:42:07 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276527.99 {   'shoulder_lift': {   'original goal_pos': -50.91591262817383,
+1796276527.99                          'safe goal_pos': -47.23076923076923}}
+1796276528.02 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.02 {   'shoulder_lift': {   'original goal_pos': -53.83034133911133,
+1796276528.02                          'safe goal_pos': -49.604395604395606}}
+1796276528.06 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.06 {   'shoulder_lift': {   'original goal_pos': -55.01567077636719,
+1796276528.06                          'safe goal_pos': -52.065934065934066}}
+1796276528.09 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.09 {   'shoulder_lift': {   'original goal_pos': -58.359886169433594,
+1796276528.09                          'safe goal_pos': -54.43956043956044}}
+1796276528.12 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.12 {   'shoulder_lift': {   'original goal_pos': -59.16046905517578,
+1796276528.12                          'safe goal_pos': -56.9010989010989}}
+1796276528.16 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.16 {   'shoulder_lift': {   'original goal_pos': -62.53218078613281,
+1796276528.16                          'safe goal_pos': -59.27472527472528}}
+1796276528.19 WARNING 2026-12-03 14:42:08 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276528.19 {   'shoulder_lift': {   'original goal_pos': -63.91236877441406,
+1796276528.19                          'safe goal_pos': -61.824175824175825}}
+1796276528.66 WARNING 2026-12-03 14:42:08 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276532.25 WARNING 2026-12-03 14:42:12 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276532.42 Right arrow key pressed. Exiting loop...
+1796276532.46 INFO 2026-12-03 14:42:12 ls/utils.py:150 Reset the environment
+1796276545.52 Right arrow key pressed. Exiting loop...
+1796276545.57 
+1796276545.67 Map:   0%|          | 0/507 [00:00<?, ? examples/s]
+1796276545.71 Map:  78%|███████▊  | 393/507 [00:00<00:00, 3893.65 examples/s]
+1796276545.71 Map: 100%|██████████| 507/507 [00:00<00:00, 3753.18 examples/s]
+1796276545.75 [mp4 @ 0x7e8ed4000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276545.77 [mp4 @ 0x7e8f82f629c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276545.79 [mp4 @ 0x1378c9c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276545.82 [mp4 @ 0x1396d5c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276545.83 INFO 2026-12-03 14:42:25 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276545.83 INFO 2026-12-03 14:42:25 ls/utils.py:150 Recording episode 2
+1796276545.83 INFO 2026-12-03 14:42:25 le_timer.py:559 Cadence (episode 2): 27.48 Hz vs 30 Hz target · 507 ticks, 18.5 s measured · 6/506 ticks over the 33.3 ms budget (work mean 10.4 ms, worst 279.9 ms)
+1796276546.12 Svt[info]: -------------------------------------------
+1796276546.12 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276546.12 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276546.12 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276546.12 Svt[info]: -------------------------------------------
+1796276546.12 Svt[warn]: Preset M12 is mapped to M10.
+1796276546.12 Svt[info]: Level of Parallelism: 2
+1796276546.12 Svt[info]: Number of PPCS 42
+1796276546.12 Svt[info]: [asm level on system : up to avx512icl]
+1796276546.12 Svt[info]: [asm level selected : up to avx512icl]
+1796276546.12 Svt[info]: -------------------------------------------
+1796276546.12 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276546.12 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276546.12 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276546.12 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276546.12 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276546.12 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276546.12 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276546.12 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276546.12 Svt[info]: Svt[info]: -------------------------------------------
+1796276546.14 Svt[info]: -------------------------------------------
+1796276546.14 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276546.14 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276546.14 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276546.14 Svt[info]: -------------------------------------------
+1796276546.14 Svt[warn]: Preset M12 is mapped to M10.
+1796276546.14 Svt[info]: Level of Parallelism: 2
+1796276546.14 Svt[info]: Number of PPCS 42
+1796276546.14 Svt[info]: [asm level on system : up to avx512icl]
+1796276546.14 Svt[info]: [asm level selected : up to avx512icl]
+1796276546.14 Svt[info]: -------------------------------------------
+1796276546.14 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276546.14 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276546.14 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276546.14 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276546.14 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276546.14 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276546.14 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276546.14 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276546.14 Svt[info]: Svt[info]: -------------------------------------------
+1796276548.23 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.23 {   'elbow_flex': {   'original goal_pos': 56.617950439453125,
+1796276548.23                       'safe goal_pos': 57.252747252747255}}
+1796276548.30 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.30 {   'elbow_flex': {   'original goal_pos': 53.64265823364258,
+1796276548.30                       'safe goal_pos': 54.175824175824175}}
+1796276548.33 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.33 {   'elbow_flex': {   'original goal_pos': 50.895687103271484,
+1796276548.33                       'safe goal_pos': 52.065934065934066}}
+1796276548.36 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.36 {   'elbow_flex': {   'original goal_pos': 47.662841796875,
+1796276548.36                       'safe goal_pos': 49.69230769230769}}
+1796276548.40 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.40 {   'elbow_flex': {   'original goal_pos': 47.36295700073242,
+1796276548.40                       'safe goal_pos': 47.67032967032967}}
+1796276548.43 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276548.43 {   'elbow_flex': {   'original goal_pos': 45.25471878051758,
+1796276548.43                       'safe goal_pos': 45.2967032967033}}
+1796276549.00 WARNING 2026-12-03 14:42:28 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276549.00 {   'elbow_flex': {   'original goal_pos': 17.715002059936523,
+1796276549.00                       'safe goal_pos': 18.21978021978022}}
+1796276549.70 WARNING 2026-12-03 14:42:29 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276549.71 WARNING 2026-12-03 14:42:29 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276549.71 {   'elbow_flex': {   'original goal_pos': -4.863311767578125,
+1796276549.71                       'safe goal_pos': -3.3186813186813184}}
+1796276549.74 WARNING 2026-12-03 14:42:29 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276549.74 {   'elbow_flex': {   'original goal_pos': -5.478183746337891,
+1796276549.74                       'safe goal_pos': -3.406593406593407}}
+1796276549.77 WARNING 2026-12-03 14:42:29 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276549.77 {   'elbow_flex': {   'original goal_pos': -6.653118133544922,
+1796276549.77                       'safe goal_pos': -4.549450549450549}}
+1796276553.29 WARNING 2026-12-03 14:42:33 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276556.88 WARNING 2026-12-03 14:42:36 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276557.96 WARNING 2026-12-03 14:42:37 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276557.96 {   'gripper': {   'original goal_pos': 6.2866010665893555,
+1796276557.96                    'safe goal_pos': 7.169684775318579}}
+1796276557.99 WARNING 2026-12-03 14:42:37 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276557.99 {   'gripper': {   'original goal_pos': 2.4281957149505615,
+1796276557.99                    'safe goal_pos': 5.6941649899396385}}
+1796276558.03 WARNING 2026-12-03 14:42:38 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276558.03 {   'gripper': {   'original goal_pos': 1.0335173606872559,
+1796276558.03                    'safe goal_pos': 3.3467471495640506}}
+1796276558.56 WARNING 2026-12-03 14:42:38 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276558.56 {   'shoulder_lift': {   'original goal_pos': -14.920751571655273,
+1796276558.56                          'safe goal_pos': -14.615384615384615}}
+1796276560.46 WARNING 2026-12-03 14:42:40 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276560.48 WARNING 2026-12-03 14:42:40 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276560.48 {   'elbow_flex': {   'original goal_pos': 53.17092514038086,
+1796276560.48                       'safe goal_pos': 53.16483516483517}}
+1796276560.50 WARNING 2026-12-03 14:42:40 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276560.50 {   'elbow_flex': {   'original goal_pos': 55.121376037597656,
+1796276560.50                       'safe goal_pos': 53.16483516483517},
+1796276560.50     'shoulder_lift': {   'original goal_pos': -83.85899353027344,
+1796276560.50                          'safe goal_pos': -83.53846153846153}}
+1796276560.54 WARNING 2026-12-03 14:42:40 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276560.54 {   'elbow_flex': {   'original goal_pos': 57.705440521240234,
+1796276560.54                       'safe goal_pos': 54.13186813186813},
+1796276560.54     'shoulder_lift': {   'original goal_pos': -85.89385986328125,
+1796276560.54                          'safe goal_pos': -84.76923076923077}}
+1796276560.57 WARNING 2026-12-03 14:42:40 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276560.57 {   'elbow_flex': {   'original goal_pos': 59.47110366821289,
+1796276560.57                       'safe goal_pos': 56.94505494505494},
+1796276560.57     'shoulder_lift': {   'original goal_pos': -88.61065673828125,
+1796276560.57                          'safe goal_pos': -87.49450549450549}}
+1796276562.07 Right arrow key pressed. Exiting loop...
+1796276562.10 INFO 2026-12-03 14:42:42 ls/utils.py:150 Reset the environment
+1796276571.13 Right arrow key pressed. Exiting loop...
+1796276571.16 
+1796276571.26 Map:   0%|          | 0/450 [00:00<?, ? examples/s]
+1796276571.28 Map:  87%|████████▋ | 390/450 [00:00<00:00, 3866.61 examples/s]
+1796276571.28 Map: 100%|██████████| 450/450 [00:00<00:00, 3700.91 examples/s]
+1796276571.33 [mp4 @ 0x7e8f00000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276571.35 [mp4 @ 0x7e8f8328d1c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276571.37 [mp4 @ 0x14fd2f00] Starting second pass: moving the moov atom to the beginning of the file
+1796276571.43 [mp4 @ 0x1396c200] Starting second pass: moving the moov atom to the beginning of the file
+1796276571.44 INFO 2026-12-03 14:42:51 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276571.44 INFO 2026-12-03 14:42:51 ls/utils.py:150 Recording episode 3
+1796276571.44 INFO 2026-12-03 14:42:51 le_timer.py:559 Cadence (episode 3): 27.65 Hz vs 30 Hz target · 450 ticks, 16.3 s measured · 4/449 ticks over the 33.3 ms budget (work mean 9.9 ms, worst 274.1 ms)
+1796276571.70 Svt[info]: -------------------------------------------
+1796276571.70 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276571.70 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276571.70 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276571.70 Svt[info]: -------------------------------------------
+1796276571.70 Svt[warn]: Preset M12 is mapped to M10.
+1796276571.70 Svt[info]: Level of Parallelism: 2
+1796276571.70 Svt[info]: Number of PPCS 42
+1796276571.70 Svt[info]: [asm level on system : up to avx512icl]
+1796276571.70 Svt[info]: [asm level selected : up to avx512icl]
+1796276571.70 Svt[info]: -------------------------------------------
+1796276571.70 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276571.70 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276571.70 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276571.70 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276571.70 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276571.70 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276571.70 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276571.70 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276571.70 Svt[info]: Svt[info]: -------------------------------------------
+1796276571.72 Svt[info]: -------------------------------------------
+1796276571.72 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276571.72 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276571.72 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276571.72 Svt[info]: -------------------------------------------
+1796276571.72 Svt[warn]: Preset M12 is mapped to M10.
+1796276571.72 Svt[info]: Level of Parallelism: 2
+1796276571.72 Svt[info]: Number of PPCS 42
+1796276571.72 Svt[info]: [asm level on system : up to avx512icl]
+1796276571.72 Svt[info]: [asm level selected : up to avx512icl]
+1796276571.72 Svt[info]: -------------------------------------------
+1796276571.72 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276571.72 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276571.72 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276571.72 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276571.72 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276571.72 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276571.72 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276571.72 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276571.72 Svt[info]: Svt[info]: -------------------------------------------
+1796276571.74 WARNING 2026-12-03 14:42:51 le_timer.py:407 Control loop is running slower (28.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276573.32 WARNING 2026-12-03 14:42:53 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276573.32 {   'elbow_flex': {   'original goal_pos': 66.5895004272461,
+1796276573.32                       'safe goal_pos': 66.83516483516483}}
+1796276573.58 WARNING 2026-12-03 14:42:53 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276573.58 {   'elbow_flex': {   'original goal_pos': 51.96293640136719,
+1796276573.58                       'safe goal_pos': 52.15384615384615}}
+1796276575.28 WARNING 2026-12-03 14:42:55 le_timer.py:407 Control loop is running slower (3.8 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276578.86 WARNING 2026-12-03 14:42:58 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276582.44 WARNING 2026-12-03 14:43:02 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276584.67 Right arrow key pressed. Exiting loop...
+1796276584.69 INFO 2026-12-03 14:43:04 ls/utils.py:150 Reset the environment
+1796276594.82 Right arrow key pressed. Exiting loop...
+1796276594.85 
+1796276594.95 Map:   0%|          | 0/368 [00:00<?, ? examples/s]
+1796276594.95 Map: 100%|██████████| 368/368 [00:00<00:00, 3692.35 examples/s]
+1796276595.00 [mp4 @ 0x7e8ec0000c40] Starting second pass: moving the moov atom to the beginning of the file
+1796276595.02 [mp4 @ 0x7e8f88001f40] Starting second pass: moving the moov atom to the beginning of the file
+1796276595.04 [mp4 @ 0x138a6140] Starting second pass: moving the moov atom to the beginning of the file
+1796276595.11 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276595.12 INFO 2026-12-03 14:43:15 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276595.12 INFO 2026-12-03 14:43:15 ls/utils.py:150 Recording episode 4
+1796276595.13 INFO 2026-12-03 14:43:15 le_timer.py:559 Cadence (episode 4): 27.78 Hz vs 30 Hz target · 368 ticks, 13.2 s measured · 4/367 ticks over the 33.3 ms budget (work mean 9.7 ms, worst 268.8 ms)
+1796276595.40 Svt[info]: -------------------------------------------
+1796276595.40 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276595.40 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276595.40 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276595.40 Svt[info]: -------------------------------------------
+1796276595.40 Svt[warn]: Preset M12 is mapped to M10.
+1796276595.40 Svt[info]: Level of Parallelism: 2
+1796276595.40 Svt[info]: Number of PPCS 42
+1796276595.40 Svt[info]: [asm level on system : up to avx512icl]
+1796276595.40 Svt[info]: [asm level selected : up to avx512icl]
+1796276595.40 Svt[info]: -------------------------------------------
+1796276595.40 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276595.40 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276595.40 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276595.40 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276595.40 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276595.40 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276595.40 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276595.40 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276595.40 Svt[info]: Svt[info]: -------------------------------------------
+1796276595.41 Svt[info]: -------------------------------------------
+1796276595.41 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276595.41 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276595.41 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276595.41 Svt[info]: -------------------------------------------
+1796276595.41 Svt[warn]: Preset M12 is mapped to M10.
+1796276595.41 Svt[info]: Level of Parallelism: 2
+1796276595.41 Svt[info]: Number of PPCS 42
+1796276595.41 Svt[info]: [asm level on system : up to avx512icl]
+1796276595.41 Svt[info]: [asm level selected : up to avx512icl]
+1796276595.41 Svt[info]: -------------------------------------------
+1796276595.41 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276595.41 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276595.41 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276595.41 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276595.41 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276595.41 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276595.41 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276595.41 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276595.41 Svt[info]: Svt[info]: -------------------------------------------
+1796276597.31 WARNING 2026-12-03 14:43:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276597.31 {   'elbow_flex': {   'original goal_pos': 41.0225830078125,
+1796276597.31                       'safe goal_pos': 42.747252747252745}}
+1796276597.45 WARNING 2026-12-03 14:43:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276597.45 {   'elbow_flex': {   'original goal_pos': 33.579898834228516,
+1796276597.45                       'safe goal_pos': 35.362637362637365}}
+1796276597.65 WARNING 2026-12-03 14:43:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276597.65 {   'elbow_flex': {   'original goal_pos': 24.178129196166992,
+1796276597.65                       'safe goal_pos': 24.725274725274723}}
+1796276598.99 WARNING 2026-12-03 14:43:18 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276601.11 WARNING 2026-12-03 14:43:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276601.11 {   'gripper': {   'original goal_pos': 5.549400329589844,
+1796276601.11                    'safe goal_pos': 6.163648558014756}}
+1796276601.14 WARNING 2026-12-03 14:43:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276601.14 {   'gripper': {   'original goal_pos': 3.1877453327178955,
+1796276601.14                    'safe goal_pos': 4.084507042253522}}
+1796276602.58 WARNING 2026-12-03 14:43:22 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276606.17 WARNING 2026-12-03 14:43:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276606.17 {   'shoulder_lift': {   'original goal_pos': -36.09938049316406,
+1796276606.17                          'safe goal_pos': -35.714285714285715}}
+1796276606.17 WARNING 2026-12-03 14:43:26 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276606.18 WARNING 2026-12-03 14:43:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276606.18 {   'shoulder_lift': {   'original goal_pos': -36.73292922973633,
+1796276606.18                          'safe goal_pos': -35.714285714285715}}
+1796276606.21 WARNING 2026-12-03 14:43:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276606.21 {   'shoulder_lift': {   'original goal_pos': -37.761505126953125,
+1796276606.21                          'safe goal_pos': -35.89010989010989}}
+1796276606.25 WARNING 2026-12-03 14:43:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276606.25 {   'shoulder_lift': {   'original goal_pos': -39.0133056640625,
+1796276606.25                          'safe goal_pos': -37.120879120879124}}
+1796276606.28 WARNING 2026-12-03 14:43:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276606.28 {   'shoulder_lift': {   'original goal_pos': -39.98500442504883,
+1796276606.28                          'safe goal_pos': -39.582417582417584}}
+1796276608.72 Right arrow key pressed. Exiting loop...
+1796276608.75 INFO 2026-12-03 14:43:28 ls/utils.py:150 Reset the environment
+1796276619.46 Right arrow key pressed. Exiting loop...
+1796276619.52 
+1796276619.63 Map:   0%|          | 0/378 [00:00<?, ? examples/s]
+1796276619.63 Map: 100%|██████████| 378/378 [00:00<00:00, 3737.43 examples/s]
+1796276619.63 Map: 100%|██████████| 378/378 [00:00<00:00, 3687.67 examples/s]
+1796276619.68 [mp4 @ 0x7e8f64000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276619.69 [mp4 @ 0x7e8f88001f40] Starting second pass: moving the moov atom to the beginning of the file
+1796276619.72 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276619.80 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276619.82 INFO 2026-12-03 14:43:39 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276619.82 INFO 2026-12-03 14:43:39 ls/utils.py:150 Recording episode 5
+1796276619.82 INFO 2026-12-03 14:43:39 le_timer.py:559 Cadence (episode 5): 27.75 Hz vs 30 Hz target · 378 ticks, 13.6 s measured · 3/377 ticks over the 33.3 ms budget (work mean 9.7 ms, worst 278.3 ms)
+1796276620.08 Svt[info]: -------------------------------------------
+1796276620.08 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276620.08 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276620.08 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276620.08 Svt[info]: -------------------------------------------
+1796276620.08 Svt[warn]: Preset M12 is mapped to M10.
+1796276620.08 Svt[info]: Level of Parallelism: 2
+1796276620.08 Svt[info]: Number of PPCS 42
+1796276620.08 Svt[info]: [asm level on system : up to avx512icl]
+1796276620.08 Svt[info]: [asm level selected : up to avx512icl]
+1796276620.08 Svt[info]: -------------------------------------------
+1796276620.08 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276620.08 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276620.08 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276620.08 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276620.08 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276620.08 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276620.08 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276620.08 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276620.08 Svt[info]: Svt[info]: -------------------------------------------
+1796276620.09 Svt[info]: -------------------------------------------
+1796276620.09 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276620.09 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276620.09 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276620.09 Svt[info]: -------------------------------------------
+1796276620.09 Svt[warn]: Preset M12 is mapped to M10.
+1796276620.09 Svt[info]: Level of Parallelism: 2
+1796276620.09 Svt[info]: Number of PPCS 42
+1796276620.09 Svt[info]: [asm level on system : up to avx512icl]
+1796276620.09 Svt[info]: [asm level selected : up to avx512icl]
+1796276620.09 Svt[info]: -------------------------------------------
+1796276620.09 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276620.09 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276620.09 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276620.09 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276620.09 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276620.09 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276620.09 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276620.09 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276620.09 Svt[info]: Svt[info]: -------------------------------------------
+1796276621.32 WARNING 2026-12-03 14:43:41 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276621.33 {   'elbow_flex': {   'original goal_pos': 69.40409851074219,
+1796276621.33                       'safe goal_pos': 70.08791208791209}}
+1796276621.39 WARNING 2026-12-03 14:43:41 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276621.39 {   'elbow_flex': {   'original goal_pos': 65.03759002685547,
+1796276621.39                       'safe goal_pos': 66.21978021978022}}
+1796276621.46 WARNING 2026-12-03 14:43:41 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276621.46 {   'elbow_flex': {   'original goal_pos': 61.42949676513672,
+1796276621.46                       'safe goal_pos': 61.64835164835165}}
+1796276623.69 WARNING 2026-12-03 14:43:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276623.69 {   'shoulder_pan': {   'original goal_pos': -69.7724609375,
+1796276623.69                         'safe goal_pos': -68.68131868131869}}
+1796276623.69 WARNING 2026-12-03 14:43:43 le_timer.py:407 Control loop is running slower (3.3 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276623.70 WARNING 2026-12-03 14:43:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276623.70 {   'shoulder_pan': {   'original goal_pos': -70.37589263916016,
+1796276623.70                         'safe goal_pos': -68.68131868131869}}
+1796276623.73 WARNING 2026-12-03 14:43:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276623.73 {   'shoulder_pan': {   'original goal_pos': -70.82040405273438,
+1796276623.73                         'safe goal_pos': -68.76923076923077}}
+1796276623.77 WARNING 2026-12-03 14:43:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276623.77 {   'shoulder_pan': {   'original goal_pos': -71.01107788085938,
+1796276623.77                         'safe goal_pos': -70.0}}
+1796276625.11 WARNING 2026-12-03 14:43:45 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276625.11 {   'gripper': {   'original goal_pos': 13.316838264465332,
+1796276625.11                    'safe goal_pos': 12.481556002682764}}
+1796276627.29 WARNING 2026-12-03 14:43:47 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276627.56 WARNING 2026-12-03 14:43:47 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276627.56 {   'gripper': {   'original goal_pos': 3.090330123901367,
+1796276627.56                    'safe goal_pos': 3.212608987256875}}
+1796276630.89 WARNING 2026-12-03 14:43:50 le_timer.py:407 Control loop is running slower (3.5 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276634.48 WARNING 2026-12-03 14:43:54 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276637.63 Right arrow key pressed. Exiting loop...
+1796276637.63 INFO 2026-12-03 14:43:57 ls/utils.py:150 Reset the environment
+1796276653.65 Right arrow key pressed. Exiting loop...
+1796276653.71 
+1796276653.81 Map:   0%|          | 0/495 [00:00<?, ? examples/s]
+1796276653.84 Map:  79%|███████▉  | 390/495 [00:00<00:00, 3876.78 examples/s]
+1796276653.84 Map: 100%|██████████| 495/495 [00:00<00:00, 3732.62 examples/s]
+1796276653.89 [mp4 @ 0x7e8f54000c40] Starting second pass: moving the moov atom to the beginning of the file
+1796276653.91 [mp4 @ 0x7e8f8af93dc0] Starting second pass: moving the moov atom to the beginning of the file
+1796276653.94 [mp4 @ 0x14fcbe80] Starting second pass: moving the moov atom to the beginning of the file
+1796276654.04 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276654.07 INFO 2026-12-03 14:44:14 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276654.07 INFO 2026-12-03 14:44:14 ls/utils.py:150 Recording episode 6
+1796276654.07 INFO 2026-12-03 14:44:14 le_timer.py:559 Cadence (episode 6): 27.78 Hz vs 30 Hz target · 495 ticks, 17.8 s measured · 4/494 ticks over the 33.3 ms budget (work mean 9.9 ms, worst 299.5 ms)
+1796276654.34 Svt[info]: -------------------------------------------
+1796276654.34 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276654.34 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276654.34 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276654.34 Svt[info]: -------------------------------------------
+1796276654.34 Svt[warn]: Preset M12 is mapped to M10.
+1796276654.34 Svt[info]: Level of Parallelism: 2
+1796276654.34 Svt[info]: Number of PPCS 42
+1796276654.34 Svt[info]: [asm level on system : up to avx512icl]
+1796276654.34 Svt[info]: [asm level selected : up to avx512icl]
+1796276654.34 Svt[info]: -------------------------------------------
+1796276654.34 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276654.34 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276654.34 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276654.34 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276654.34 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276654.34 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276654.34 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276654.34 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276654.34 Svt[info]: Svt[info]: -------------------------------------------
+1796276654.35 Svt[info]: -------------------------------------------
+1796276654.35 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276654.35 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276654.35 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276654.35 Svt[info]: -------------------------------------------
+1796276654.35 Svt[warn]: Preset M12 is mapped to M10.
+1796276654.35 Svt[info]: Level of Parallelism: 2
+1796276654.35 Svt[info]: Number of PPCS 42
+1796276654.35 Svt[info]: [asm level on system : up to avx512icl]
+1796276654.35 Svt[info]: [asm level selected : up to avx512icl]
+1796276654.35 Svt[info]: -------------------------------------------
+1796276654.35 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276654.35 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276654.35 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276654.35 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276654.35 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276654.35 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276654.35 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276654.35 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276654.35 Svt[info]: Svt[info]: -------------------------------------------
+1796276655.59 WARNING 2026-12-03 14:44:15 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276655.59 {   'elbow_flex': {   'original goal_pos': 68.45223999023438,
+1796276655.59                       'safe goal_pos': 69.03296703296704}}
+1796276657.93 WARNING 2026-12-03 14:44:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276657.93 {   'elbow_flex': {   'original goal_pos': 2.9116859436035156,
+1796276657.93                       'safe goal_pos': 5.032967032967033}}
+1796276657.93 WARNING 2026-12-03 14:44:17 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276657.94 WARNING 2026-12-03 14:44:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276657.94 {   'elbow_flex': {   'original goal_pos': 2.4897499084472656,
+1796276657.94                       'safe goal_pos': 5.032967032967033}}
+1796276657.97 WARNING 2026-12-03 14:44:17 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276657.97 {   'elbow_flex': {   'original goal_pos': 2.7796249389648438,
+1796276657.97                       'safe goal_pos': 5.032967032967033}}
+1796276658.01 WARNING 2026-12-03 14:44:18 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276658.01 {   'elbow_flex': {   'original goal_pos': 2.7744789123535156,
+1796276658.01                       'safe goal_pos': 3.8901098901098905}}
+1796276661.52 WARNING 2026-12-03 14:44:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276661.52 {   'gripper': {   'original goal_pos': 1.3210166692733765,
+1796276661.52                    'safe goal_pos': 1.4017437961099937}}
+1796276661.52 WARNING 2026-12-03 14:44:21 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276661.53 WARNING 2026-12-03 14:44:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276661.53 {   'gripper': {   'original goal_pos': 1.1757252216339111,
+1796276661.53                    'safe goal_pos': 1.4017437961099937}}
+1796276661.56 WARNING 2026-12-03 14:44:21 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276661.56 {   'gripper': {   'original goal_pos': 0.4186522960662842,
+1796276661.56                    'safe goal_pos': 1.3346747149564049}}
+1796276665.11 WARNING 2026-12-03 14:44:25 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276666.79 WARNING 2026-12-03 14:44:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276666.79 {   'gripper': {   'original goal_pos': 5.357965469360352,
+1796276666.79                    'safe goal_pos': 5.425888665325285}}
+1796276666.83 WARNING 2026-12-03 14:44:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276666.83 {   'gripper': {   'original goal_pos': 2.7956206798553467,
+1796276666.83                    'safe goal_pos': 3.7491616364855798}}
+1796276666.86 WARNING 2026-12-03 14:44:26 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276666.86 {   'gripper': {   'original goal_pos': 1.1396589279174805,
+1796276666.86                    'safe goal_pos': 2.0053655264922874}}
+1796276667.70 WARNING 2026-12-03 14:44:27 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276667.70 {   'shoulder_lift': {   'original goal_pos': -40.42540740966797,
+1796276667.70                          'safe goal_pos': -40.02197802197802}}
+1796276667.73 WARNING 2026-12-03 14:44:27 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276667.73 {   'shoulder_lift': {   'original goal_pos': -42.4539680480957,
+1796276667.73                          'safe goal_pos': -42.13186813186813}}
+1796276667.77 WARNING 2026-12-03 14:44:27 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276667.77 {   'shoulder_lift': {   'original goal_pos': -44.974884033203125,
+1796276667.77                          'safe goal_pos': -44.59340659340659}}
+1796276667.90 WARNING 2026-12-03 14:44:27 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276667.90 {   'shoulder_lift': {   'original goal_pos': -53.5639533996582,
+1796276667.90                          'safe goal_pos': -53.56043956043956}}
+1796276668.70 WARNING 2026-12-03 14:44:28 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276670.83 Right arrow key pressed. Exiting loop...
+1796276670.85 INFO 2026-12-03 14:44:30 ls/utils.py:150 Reset the environment
+1796276685.30 Right arrow key pressed. Exiting loop...
+1796276685.33 
+1796276685.43 Map:   0%|          | 0/465 [00:00<?, ? examples/s]
+1796276685.46 Map:  83%|████████▎ | 384/465 [00:00<00:00, 3818.34 examples/s]
+1796276685.46 Map: 100%|██████████| 465/465 [00:00<00:00, 3667.49 examples/s]
+1796276685.50 [mp4 @ 0x7e8eaf1e3c80] Starting second pass: moving the moov atom to the beginning of the file
+1796276685.52 [mp4 @ 0x7e8f8a593b40] Starting second pass: moving the moov atom to the beginning of the file
+1796276685.55 [mp4 @ 0x14fc5480] Starting second pass: moving the moov atom to the beginning of the file
+1796276685.67 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276685.69 INFO 2026-12-03 14:44:45 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276685.69 INFO 2026-12-03 14:44:45 ls/utils.py:150 Recording episode 7
+1796276685.69 INFO 2026-12-03 14:44:45 le_timer.py:559 Cadence (episode 7): 27.71 Hz vs 30 Hz target · 465 ticks, 16.8 s measured · 4/464 ticks over the 33.3 ms budget (work mean 10.0 ms, worst 280.8 ms)
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276685.98 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276685.98 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[warn]: Preset M12 is mapped to M10.
+1796276685.98 Svt[info]: Level of Parallelism: 2
+1796276685.98 Svt[info]: Number of PPCS 42
+1796276685.98 Svt[info]: [asm level on system : up to avx512icl]
+1796276685.98 Svt[info]: [asm level selected : up to avx512icl]
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276685.98 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276685.98 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276685.98 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276685.98 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276685.98 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276685.98 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276685.98 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276685.98 Svt[info]: Svt[info]: -------------------------------------------
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276685.98 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276685.98 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[warn]: Preset M12 is mapped to M10.
+1796276685.98 Svt[info]: Level of Parallelism: 2
+1796276685.98 Svt[info]: Number of PPCS 42
+1796276685.98 Svt[info]: [asm level on system : up to avx512icl]
+1796276685.98 Svt[info]: [asm level selected : up to avx512icl]
+1796276685.98 Svt[info]: -------------------------------------------
+1796276685.98 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276685.98 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276685.98 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276685.98 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276685.98 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276685.98 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276685.98 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276685.98 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276685.98 Svt[info]: Svt[info]: -------------------------------------------
+1796276688.19 WARNING 2026-12-03 14:44:48 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276688.19 {   'elbow_flex': {   'original goal_pos': 43.66539001464844,
+1796276688.19                       'safe goal_pos': 43.8021978021978}}
+1796276688.23 WARNING 2026-12-03 14:44:48 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276688.23 {   'elbow_flex': {   'original goal_pos': 41.47107696533203,
+1796276688.23                       'safe goal_pos': 41.956043956043956}}
+1796276689.58 WARNING 2026-12-03 14:44:49 le_timer.py:407 Control loop is running slower (3.5 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276689.62 WARNING 2026-12-03 14:44:49 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276689.62 {   'elbow_flex': {   'original goal_pos': -7.660575866699219,
+1796276689.62                       'safe goal_pos': -7.450549450549451}}
+1796276693.18 WARNING 2026-12-03 14:44:53 le_timer.py:407 Control loop is running slower (3.5 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276694.09 WARNING 2026-12-03 14:44:54 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276694.09 {   'gripper': {   'original goal_pos': 4.9587907791137695,
+1796276694.09                    'safe goal_pos': 6.230717639168343}}
+1796276694.12 WARNING 2026-12-03 14:44:54 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276694.12 {   'gripper': {   'original goal_pos': 2.9410972595214844,
+1796276694.12                    'safe goal_pos': 4.82226693494299}}
+1796276694.15 WARNING 2026-12-03 14:44:54 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276694.15 {   'gripper': {   'original goal_pos': 0.8729689121246338,
+1796276694.15                    'safe goal_pos': 2.8101945003353457}}
+1796276696.77 WARNING 2026-12-03 14:44:56 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276699.32 WARNING 2026-12-03 14:44:59 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276699.32 {   'gripper': {   'original goal_pos': 2.754581928253174,
+1796276699.32                    'safe goal_pos': 3.4808853118712264}}
+1796276700.36 WARNING 2026-12-03 14:45:00 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276702.90 Right arrow key pressed. Exiting loop...
+1796276702.90 INFO 2026-12-03 14:45:02 ls/utils.py:150 Reset the environment
+1796276710.96 Right arrow key pressed. Exiting loop...
+1796276711.01 
+1796276711.12 Map:   0%|          | 0/477 [00:00<?, ? examples/s]
+1796276711.14 Map:  82%|████████▏ | 389/477 [00:00<00:00, 3868.82 examples/s]
+1796276711.14 Map: 100%|██████████| 477/477 [00:00<00:00, 3731.50 examples/s]
+1796276711.19 [mp4 @ 0x7e8ef0000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276711.21 [mp4 @ 0x7e8f8a593b40] Starting second pass: moving the moov atom to the beginning of the file
+1796276711.24 [mp4 @ 0x13951900] Starting second pass: moving the moov atom to the beginning of the file
+1796276711.38 [mp4 @ 0x127e67c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276711.41 INFO 2026-12-03 14:45:11 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276711.41 INFO 2026-12-03 14:45:11 ls/utils.py:150 Recording episode 8
+1796276711.41 INFO 2026-12-03 14:45:11 le_timer.py:559 Cadence (episode 8): 27.71 Hz vs 30 Hz target · 477 ticks, 17.2 s measured · 4/476 ticks over the 33.3 ms budget (work mean 10.1 ms, worst 287.5 ms)
+1796276711.69 Svt[info]: -------------------------------------------
+1796276711.69 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276711.69 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276711.69 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276711.69 Svt[info]: -------------------------------------------
+1796276711.70 Svt[warn]: Preset M12 is mapped to M10.
+1796276711.70 Svt[info]: Level of Parallelism: 2
+1796276711.70 Svt[info]: Number of PPCS 42
+1796276711.70 Svt[info]: [asm level on system : up to avx512icl]
+1796276711.70 Svt[info]: [asm level selected : up to avx512icl]
+1796276711.70 Svt[info]: -------------------------------------------
+1796276711.70 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276711.70 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276711.70 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276711.70 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276711.70 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276711.70 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276711.70 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276711.70 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276711.70 Svt[info]: Svt[info]: -------------------------------------------
+1796276711.70 Svt[info]: -------------------------------------------
+1796276711.70 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276711.70 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276711.70 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276711.70 Svt[info]: -------------------------------------------
+1796276711.70 Svt[warn]: Preset M12 is mapped to M10.
+1796276711.70 Svt[info]: Level of Parallelism: 2
+1796276711.70 Svt[info]: Number of PPCS 42
+1796276711.70 Svt[info]: [asm level on system : up to avx512icl]
+1796276711.70 Svt[info]: [asm level selected : up to avx512icl]
+1796276711.70 Svt[info]: -------------------------------------------
+1796276711.70 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276711.70 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276711.70 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276711.70 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276711.70 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276711.70 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276711.70 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276711.70 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276711.70 Svt[info]: Svt[info]: -------------------------------------------
+1796276712.81 WARNING 2026-12-03 14:45:12 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276712.81 {   'elbow_flex': {   'original goal_pos': 74.19196319580078,
+1796276712.81                       'safe goal_pos': 74.83516483516483}}
+1796276712.94 WARNING 2026-12-03 14:45:12 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276712.94 {   'elbow_flex': {   'original goal_pos': 66.26148223876953,
+1796276712.94                       'safe goal_pos': 66.74725274725274}}
+1796276713.14 WARNING 2026-12-03 14:45:13 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276713.14 {   'elbow_flex': {   'original goal_pos': 56.282405853271484,
+1796276713.14                       'safe goal_pos': 56.63736263736264}}
+1796276713.17 WARNING 2026-12-03 14:45:13 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276713.17 {   'elbow_flex': {   'original goal_pos': 54.63294219970703,
+1796276713.17                       'safe goal_pos': 54.79120879120879}}
+1796276715.28 WARNING 2026-12-03 14:45:15 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276716.36 WARNING 2026-12-03 14:45:16 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276716.36 {   'gripper': {   'original goal_pos': 2.2093148231506348,
+1796276716.36                    'safe goal_pos': 4.218645204560698}}
+1796276716.39 WARNING 2026-12-03 14:45:16 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276716.39 {   'gripper': {   'original goal_pos': 1.8907523155212402,
+1796276716.39                    'safe goal_pos': 2.0724346076458744}}
+1796276718.87 WARNING 2026-12-03 14:45:18 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276720.96 WARNING 2026-12-03 14:45:20 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276720.96 {   'gripper': {   'original goal_pos': 1.3062119483947754,
+1796276720.96                    'safe goal_pos': 1.5358819584171695}}
+1796276722.46 WARNING 2026-12-03 14:45:22 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276723.87 Right arrow key pressed. Exiting loop...
+1796276723.87 INFO 2026-12-03 14:45:23 ls/utils.py:150 Reset the environment
+1796276731.67 Right arrow key pressed. Exiting loop...
+1796276731.72 
+1796276731.82 Map:   0%|          | 0/343 [00:00<?, ? examples/s]
+1796276731.82 Map: 100%|██████████| 343/343 [00:00<00:00, 3513.58 examples/s]
+1796276731.87 [mp4 @ 0x7e8f3c000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276731.89 [mp4 @ 0x7e8f88001f40] Starting second pass: moving the moov atom to the beginning of the file
+1796276731.93 [mp4 @ 0x13951900] Starting second pass: moving the moov atom to the beginning of the file
+1796276732.07 [mp4 @ 0x138a37c0] Starting second pass: moving the moov atom to the beginning of the file
+1796276732.10 INFO 2026-12-03 14:45:32 ence/sync.py:79 Resetting sync inference state (policy + processors)
+1796276732.10 INFO 2026-12-03 14:45:32 ls/utils.py:150 Recording episode 9
+1796276732.11 INFO 2026-12-03 14:45:32 le_timer.py:559 Cadence (episode 9): 27.53 Hz vs 30 Hz target · 343 ticks, 12.5 s measured · 3/342 ticks over the 33.3 ms budget (work mean 9.8 ms, worst 275.8 ms)
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276732.39 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276732.39 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[warn]: Preset M12 is mapped to M10.
+1796276732.39 Svt[info]: Level of Parallelism: 2
+1796276732.39 Svt[info]: Number of PPCS 42
+1796276732.39 Svt[info]: [asm level on system : up to avx512icl]
+1796276732.39 Svt[info]: [asm level selected : up to avx512icl]
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276732.39 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276732.39 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276732.39 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276732.39 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276732.39 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276732.39 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276732.39 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276732.39 Svt[info]: Svt[info]: -------------------------------------------
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v3.0.0
+1796276732.39 Svt[info]: SVT [build]  :	GCC 14.2.1 20250110 (Red Hat 14.2.1-7)	 64 bit
+1796276732.39 Svt[info]: LIB Build date: Jul  3 2025 03:14:07
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[warn]: Preset M12 is mapped to M10.
+1796276732.39 Svt[info]: Level of Parallelism: 2
+1796276732.39 Svt[info]: Number of PPCS 42
+1796276732.39 Svt[info]: [asm level on system : up to avx512icl]
+1796276732.39 Svt[info]: [asm level selected : up to avx512icl]
+1796276732.39 Svt[info]: -------------------------------------------
+1796276732.39 Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+1796276732.39 Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+1796276732.39 Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+1796276732.39 Svt[info]: SVT [config]: preset / tune / pred struct 					: 10 / PSNR / random access
+1796276732.39 Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 16 / key frame
+1796276732.39 Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30 
+1796276732.39 Svt[info]: SVT [config]: AQ mode / variance boost 					: 2 / 0
+1796276732.39 Svt[info]: SVT [config]: sharpness / luminance-based QP bias 			: 0 / 0
+1796276732.39 Svt[info]: Svt[info]: -------------------------------------------
+1796276733.83 WARNING 2026-12-03 14:45:33 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276733.83 {   'elbow_flex': {   'original goal_pos': 66.54904174804688,
+1796276733.83                       'safe goal_pos': 66.65934065934066}}
+1796276734.30 WARNING 2026-12-03 14:45:34 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276734.30 {   'elbow_flex': {   'original goal_pos': 42.36573791503906,
+1796276734.30                       'safe goal_pos': 43.45054945054945}}
+1796276734.43 WARNING 2026-12-03 14:45:34 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276734.43 {   'elbow_flex': {   'original goal_pos': 34.79427719116211,
+1796276734.43                       'safe goal_pos': 36.15384615384615}}
+1796276734.64 WARNING 2026-12-03 14:45:34 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276734.64 {   'elbow_flex': {   'original goal_pos': 25.632946014404297,
+1796276734.64                       'safe goal_pos': 25.86813186813187}}
+1796276735.97 WARNING 2026-12-03 14:45:35 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276738.09 WARNING 2026-12-03 14:45:38 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276738.09 {   'gripper': {   'original goal_pos': 3.6949117183685303,
+1796276738.09                    'safe goal_pos': 4.486921529175051}}
+1796276739.57 WARNING 2026-12-03 14:45:39 le_timer.py:407 Control loop is running slower (3.6 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276741.89 WARNING 2026-12-03 14:45:41 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276741.89 {   'gripper': {   'original goal_pos': 1.2483160495758057,
+1796276741.89                    'safe goal_pos': 1.3346747149564049}}
+1796276743.16 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.16 {   'shoulder_lift': {   'original goal_pos': -43.619197845458984,
+1796276743.16                          'safe goal_pos': -42.65934065934066}}
+1796276743.16 WARNING 2026-12-03 14:45:43 le_timer.py:407 Control loop is running slower (3.7 Hz) than the target FPS (30 Hz). Dataset frames might be dropped and robot control might be unstable. Common causes are: 1) Camera FPS not keeping up 2) Policy inference (action or text) taking too long 3) CPU starvation
+1796276743.17 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.17 {   'shoulder_lift': {   'original goal_pos': -44.464752197265625,
+1796276743.17                          'safe goal_pos': -42.65934065934066}}
+1796276743.20 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.20 {   'shoulder_lift': {   'original goal_pos': -45.25986099243164,
+1796276743.20                          'safe goal_pos': -42.65934065934066}}
+1796276743.23 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.23 {   'shoulder_lift': {   'original goal_pos': -46.01479721069336,
+1796276743.23                          'safe goal_pos': -43.8021978021978}}
+1796276743.26 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.26 {   'shoulder_lift': {   'original goal_pos': -47.11296844482422,
+1796276743.26                          'safe goal_pos': -46.26373626373626}}
+1796276743.30 WARNING 2026-12-03 14:45:43 ts/utils.py:123 Relative goal position magnitude had to be clamped to be safe.
+1796276743.30 {   'shoulder_lift': {   'original goal_pos': -49.103919982910156,
+1796276743.30                          'safe goal_pos': -48.9010989010989}}
+1796276745.69 Right arrow key pressed. Exiting loop...
+1796276745.73 
+1796276745.84 Map:   0%|          | 0/377 [00:00<?, ? examples/s]
+1796276745.84 Map:  99%|█████████▉| 374/377 [00:00<00:00, 3700.74 examples/s]
+1796276745.84 Map: 100%|██████████| 377/377 [00:00<00:00, 3552.05 examples/s]
+1796276745.88 [mp4 @ 0x7e8f68000c00] Starting second pass: moving the moov atom to the beginning of the file
+1796276745.91 [mp4 @ 0x7e8f88001f40] Starting second pass: moving the moov atom to the beginning of the file
+1796276745.95 [mp4 @ 0x13951900] Starting second pass: moving the moov atom to the beginning of the file
+1796276746.11 [mp4 @ 0x15026ac0] Starting second pass: moving the moov atom to the beginning of the file
+1796276746.15 INFO 2026-12-03 14:45:46 episodic.py:232 Episodic control loop ended — saving any in-progress episode
+1796276746.15 INFO 2026-12-03 14:45:46 le_timer.py:559 Cadence (episode 10): 27.73 Hz vs 30 Hz target · 377 ticks, 13.6 s measured · 3/376 ticks over the 33.3 ms budget (work mean 9.7 ms, worst 280.3 ms)
+1796276746.15 INFO 2026-12-03 14:45:46 le_timer.py:606 Cadence summary — whole run, 10 episodes · target 30 Hz (33.3 ms budget per tick): 4401 ticks, 4391 judged
+1796276746.15   effective cadence: 27.68 Hz over 159.0 s measured
+1796276746.15   ticks over the 33.3 ms work budget: 41/4391 (0.9%) — work mean 10.0 ms, worst 299.5 ms
+1796276746.15   ticks whose cadence slipped outside the loop body (sleep overshoot / CPU starvation while pacing): 20
+1796276746.15   loop-body steps (share of measured work):
+1796276746.15     observe      mean   1.38 ms · worst  27.61 ms ·  13.0% of work · 4401 calls
+1796276746.15     process_obs  mean   0.01 ms · worst   0.06 ms ·   0.1% of work · 4401 calls
+1796276746.15     infer        mean   7.36 ms · worst 296.44 ms ·  69.7% of work · 4401 calls
+1796276746.15     send         mean   1.24 ms · worst   6.26 ms ·  11.7% of work · 4401 calls
+1796276746.15     telemetry    mean   0.00 ms · worst   0.04 ms ·   0.0% of work · 4401 calls
+1796276746.15     record       mean   0.37 ms · worst   5.29 ms ·   3.5% of work · 4401 calls
+1796276746.15   pacing headroom: 25.5 ms slept per tick on average (max 28.6 ms) — near zero means the loop is saturated
+1796276746.15 INFO 2026-12-03 14:45:46 ls/utils.py:150 Stop recording
+1796276747.54 INFO 2026-12-03 14:45:47 episodic.py:357 Finalizing dataset...
+1796276747.54 INFO 2026-12-03 14:45:47 ies/core.py:267 Stopping inference engine...
+1796276747.54 INFO 2026-12-03 14:45:47 ence/sync.py:75 SyncInferenceEngine stopped
+1796276747.54 INFO 2026-12-03 14:45:47 ies/core.py:289 Returning robot to initial position before shutdown...
+1796276750.80 INFO 2026-12-03 14:45:50 ies/core.py:295 Disconnecting robot: disable_torque_on_disconnect=True; a prior hold command does not guarantee pose retention after disconnect
+1796276750.86 INFO 2026-12-03 14:45:50 a_opencv.py:634 OpenCVCamera(/dev/cam_top) disconnected.
+1796276750.92 INFO 2026-12-03 14:45:50 a_opencv.py:634 OpenCVCamera(/dev/cam_wrist) disconnected.
+1796276750.92 INFO 2026-12-03 14:45:50 follower.py:221 follower SOFollower disconnected.
+1796276750.92 INFO 2026-12-03 14:45:50 ls/utils.py:150 Exiting
+1796276750.92 INFO 2026-12-03 14:45:50 episodic.py:378 Episodic strategy teardown complete
+1796276750.92 INFO 2026-12-03 14:45:50 _rollout.py:280 Rollout finished

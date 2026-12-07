@@ -1,0 +1,5 @@
+Per-model control loop on CPU (i7-1165G7, sync inference, n_action_steps=100)
+model        episodes loop Hz (median) work mean ms slowest tick ms: median    p95    max  ticks > 33.3 ms
+ACT               100            27.65         10.1                   291.1  335.4  426.9            1.01%
+ACT + VCReg       100            27.65         10.2                   291.5  389.4  427.1            1.02%
+ACT + TCReg       100            27.65         10.1                   289.6  336.6  437.9            0.99%

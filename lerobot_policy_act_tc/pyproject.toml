@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# The name must start with "lerobot_policy_" so that LeRobot registers it as a plugin.
+name = "lerobot_policy_act_tc"
+version = "0.1.0"
+description = "ACT with a training-only temporal context loss"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+packages = ["lerobot_policy_act_tc"]
